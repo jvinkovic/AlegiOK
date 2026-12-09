@@ -1,3 +1,4 @@
+import { router } from 'expo-router';
 import { useState } from 'react';
 import { Linking, Platform, Switch } from 'react-native';
 
@@ -64,6 +65,7 @@ export default function AlertsScreen() {
       <AppText variant="muted">{t('settings.privacy')}</AppText>
       {Platform.OS === 'web' ? <AppText variant="muted">{t('settings.privacyWeb')}</AppText> : null}
       <Row>
+        <Button small variant="secondary" title={t('privacy.title')} onPress={() => router.push('/privacy')} />
         <Button small variant="danger" title={t('settings.clear')} onPress={clearAll} />
       </Row>
       <AppText variant="small" onPress={() => Linking.openURL(OFF_HOME)}>

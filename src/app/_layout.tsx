@@ -10,6 +10,7 @@ function RootStack() {
       <Stack.Screen name="(tabs)" options={{ headerShown: false, title: 'AlergiOK' }} />
       <Stack.Screen name="report/[barcode]" options={{ title: t('report.title') }} />
       <Stack.Screen name="product/[id]" options={{ title: t('form.editTitle') }} />
+      <Stack.Screen name="privacy" options={{ title: t('privacy.title') }} />
     </Stack>
   );
 }

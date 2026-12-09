@@ -101,6 +101,9 @@ const en = {
 
   'settings.language': 'Language',
   'settings.privacyTitle': 'Privacy',
+  'privacy.title': 'Privacy policy',
+  'privacy.updated': 'Last updated {date}',
+  'privacy.contact': 'Contact',
   'settings.privacy':
     'Your allergens and products are stored only on this device. Barcodes are sent to Open Food Facts to look up products, and like any website it sees your IP address. AlergiOK has no server and collects no data.',
   'settings.privacyWeb': 'In a web browser, your data is kept only in this browser on this device.',
@@ -215,6 +218,9 @@ const hr: Record<StringKey, string> = {
 
   'settings.language': 'Jezik',
   'settings.privacyTitle': 'Privatnost',
+  'privacy.title': 'Pravila privatnosti',
+  'privacy.updated': 'Zadnja izmjena {date}',
+  'privacy.contact': 'Kontakt',
   'settings.privacy':
     'Tvoji alergeni i proizvodi spremljeni su samo na ovom uređaju. Barkodovi se šalju servisu Open Food Facts radi pretrage proizvoda, koji kao i svaka web stranica vidi tvoju IP adresu. AlergiOK nema poslužitelj i ne prikuplja podatke.',
   'settings.privacyWeb': 'U web pregledniku podaci se čuvaju samo u ovom pregledniku na ovom uređaju.',

@@ -1,0 +1,13 @@
+{
+  "name": "AlergiOK",
+  "short_name": "AlergiOK",
+  "description": "Scan food barcodes and check them against your allergens. Data stays on your device.",
+  "icons": [
+    { "src": "/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "/icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#1565C0",
+  "background_color": "#F4F6F8"
+}

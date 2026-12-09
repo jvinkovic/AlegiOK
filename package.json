@@ -40,6 +40,10 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "build:web": "node ./scripts/copy-zxing-wasm.mjs && expo export --platform web",
+    "deploy:web": "npm run build:web && npx eas-cli@latest deploy --prod",
+    "build:android": "npx eas-cli@latest build --platform android --profile production",
+    "build:android:preview": "npx eas-cli@latest build --platform android --profile preview",
+    "submit:android": "npx eas-cli@latest submit --platform android --profile production",
     "lint": "expo lint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run"
